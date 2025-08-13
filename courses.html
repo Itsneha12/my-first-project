@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Choose Your Course</title>
+    <link rel="stylesheet" href="style4.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Welcome to E-Learning</h1>
+        <p>Select a course to start learning:</p>
+
+        <div class="courses-container">
+            <div class="course-card" onclick="showCourseDetails('course1')">
+                <img src="https://via.placeholder.com/200" alt="Course 1">
+                <h3>Web Development</h3>
+                <p>Learn how to build websites from scratch!</p>
+            </div>
+
+            <div class="course-card" onclick="showCourseDetails('course2')">
+                <img src="https://via.placeholder.com/200" alt="Course 2">
+                <h3>Data Science</h3>
+                <p>Analyze data and build predictive models.</p>
+            </div>
+
+            <div class="course-card" onclick="showCourseDetails('course3')">
+                <img src="https://via.placeholder.com/200" alt="Course 3">
+                <h3>Graphic Design</h3>
+                <p>Design stunning visuals using industry tools.</p>
+            </div>
+        </div>
+
+        <div id="course-details" class="course-details">
+            <h2>Course Details</h2>
+            <p id="course-description">Select a course to see more details.</p>
+            <button id="enroll-button" onclick="enrollCourse()">Enroll Now</button>
+        </div>
+    </div>
+
+    <script src="script4.js"></script>
+</body>
+</html>
